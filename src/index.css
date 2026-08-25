@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: ui-serif, Georgia, 'Times New Roman', serif;
+}
+
+* {
+  box-sizing: border-box;
+}
